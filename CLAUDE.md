@@ -28,7 +28,7 @@ Projekt obsahuje jednostránkovou HTML šablonu pro pozvánky na různé akce (f
 ## Aktuální akce
 
 - Vánoční večírek, 21. 12. 2026, začátek 19:00
-- Místo: Kralínská Holka
+- Místo: U Dvou Kohoutů
 - Dress code: business casual
 - Soubor: `vanocni-vecirek.html`
 
