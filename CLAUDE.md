@@ -25,6 +25,20 @@ Projekt obsahuje jednostránkovou HTML šablonu pro pozvánky na různé akce (f
 3. Nic dalšího v kódu neměnit, pokud o to uživatel nepožádá.
 4. Ověřit, že chybějící údaje (např. `address`, `rsvp`) jsou prázdné/`null`, ne vymyšlené.
 
+## Pojmenování commitů
+
+- Název commitu je česky, s diakritikou, ve tvaru `<Činnost> <čeho> [upřesnění]`: velké písmeno na začátku, bez tečky na konci, ideálně do 60 znaků.
+- Činnost je podstatné jméno:
+  - `Přidání` – nová pozvánka, sekce nebo údaj (`Přidání pozvánky na firemní piknik`)
+  - `Změna` – úprava existujícího údaje nebo vzhledu (`Změna místa konání na U Dvou Kohoutů`)
+  - `Oprava` – chyba nebo překlep (`Oprava odpočtu na pozvánce na vánoční večírek`)
+  - `Odebrání` – smazání souboru, sekce nebo údaje (`Odebrání dress codu z novoroční pozvánky`)
+  - `Přejmenování` – změna názvu souboru (`Přejmenování novorocni-vecirek.html na index.html`)
+  - `Vrácení` – návrat k předchozímu stavu (`Vrácení místa konání na Kralínská Holka`)
+- Z názvu musí být jasné, co se změnilo a čeho se to týká. Nepoužívat obecné názvy jako `Úpravy`, `Update` nebo `Oprava chyb`.
+- Jeden commit = jedna logická změna. Úprava pozvánky a odpovídající úprava `CLAUDE.md` patří do stejného commitu.
+- Pokud důvod změny není z názvu zřejmý, vysvětlit ho v těle commitu (oddělené prázdným řádkem).
+
 ## Aktuální akce
 
 - Vánoční večírek, 21. 12. 2026, začátek 19:00
